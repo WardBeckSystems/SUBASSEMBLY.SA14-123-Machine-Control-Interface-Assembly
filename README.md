@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-123. A circuit-board assembly used inside mo
 
 [M5200A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M5200A.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1985 - M5200A - 14-123-02-001 - MACHINE CONTROL INTERFACE ASSEMBLY SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/INPUT-PRE-AMPS/M5200A/1985%20-%20M5200A%20-%2014-123-02-001%20-%20MACHINE%20CONTROL%20INTERFACE%20ASSEMBLY%20SCHEMATIC.jpg)
